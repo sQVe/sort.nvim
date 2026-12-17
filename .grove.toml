@@ -1,0 +1,14 @@
+# Grove - Git worktree management
+# https://github.com/sqve/grove
+
+[preserve]
+patterns = [
+  ".env",
+  ".env.keys",
+  ".env.local",
+  ".env.*.local",
+  ".envrc",
+  ".grove.toml",
+  ".linear.toml",
+  "docker-compose.override.yml",
+]
